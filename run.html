@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUNNER</title>
+    <style>
+        body{
+           
+        }
+        #pan{
+            position: absolute;
+            left: 0px;
+            width: 400px;
+            top: 100px;
+        }
+        h1{
+            color: brown;
+        }
+
+        button{
+            margin-top: 300px;
+            margin-left: 100px;
+            padding: 20px;
+            color: blue;
+            font-weight: bolder;
+            background-color: antiquewhite;
+            width: 100px;
+         }
+
+      
+    </style>
+</head>
+<body>
+
+    <h1><center>GO CAT</center></h1>
+   
+    <img src="cat.gif" id="pan">
+    <br><br><br><br><br><br><br><br><br>
+    <div class="box">
+      <button onclick="start()">START</button>
+      <button onclick="stop()">STOP</button>
+
+    </div>
+    <script>
+        let pan=document.getElementById("pan");
+        let position=0;
+        let move;
+        function moveimg(){
+            position=position+2;
+            pan.style.left=position+"px";
+
+        }
+
+        function start(){
+           move= setInterval(moveimg,20);
+
+        }
+
+         function stop(){
+            clearInterval(move);
+
+        }
+
+
+    </script>
+    
+</body>
+</html>

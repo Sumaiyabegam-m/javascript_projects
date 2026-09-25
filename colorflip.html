@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>colorflipper</title>
+    <link href="colorflip.css" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <h1>COLOR FLIPPER</h1>
+        <H1 id="colorcode">#000000</H1>
+    </nav>
+    <div class="container">
+    <div class="wrapper">
+     
+            
+                <button id="btn" onclick="change()">CHANGE BACKGROUND</button>
+            
+
+        </div>
+    </div>
+
+    <script>
+        let hexchar=[0,1,2,3,4,5,6,7,8,9,
+            "A","B","C",
+            "D","E","F"
+        ];
+        function change(){
+            let hex="#";
+            for (let i=0;i<6;i++){
+                let randno=Math.floor(Math.random()*hexchar.length);//give randno from index
+                 hex=hex+hexchar[randno];
+                console.log(hex);
+                document.body.style.backgroundColor=hex;
+                document.getElementById("colorcode").innerHTML=hex;
+                colorcode.style.color=hex;
+            }
+        }
+    </script>
+    
+</body>
+</html>

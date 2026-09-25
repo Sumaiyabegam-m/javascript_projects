@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="income.css" rel="stylesheet" >
+</head>
+<body>
+    <center><form class="form">
+        <h2 class="head">TRANSACTION SYSTEM</h2>
+        <input type="text" id="balance" placeholder="ENTER BALANCE"><br><br>
+        <input type="text" id="amount" placeholder="ENTER WITHDRAWL AMOUNT"><br><br>
+        <button type="button" class="button" onclick="calc()">SUBMIT</button>
+        <div id="output">
+
+        </div>
+    </form>
+   
+    </center>
+    <script>
+        function calc() {
+            let balance=Number(document.getElementById("balance").value);
+            let amount=Number(document.getElementById("amount").value)
+            let res;
+            if(amount>balance){
+                res="INSUFFICIENT  BALANCE .   YOUR BALANCE:"  +balance;
+            }
+            else{
+                res="WITHDRAW SUCCESSFUL,YOUR CURRENT BALANCE:  "+(balance-amount);
+                
+                
+            }
+            document.getElementById("output").innerHTML=res;
+            
+        }
+    </script> 
+</body>
+
+</html>

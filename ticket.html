@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Paying System</title>
+    <link rel="stylesheet" href="tick.css">
+</head>
+<body>
+    <form class="form">
+      <center> <h1 class="h1">TICKET PAYING SYSTEM</h1></center> 
+      <label class="label" for="count" > NO OF PASSENGERS   </label>
+      <input type="number" id="count" min="1" max="30"><br><br><br>
+      <div id="result"></div>
+      <center> <button type="button" id="b1" onclick="total()">TOTAL</button></center>
+     
+    
+      
+    </form>
+    <script>
+        function total(){
+        let count=Number(document.getElementById("count").value);
+        let res=count*100;
+        document.getElementById("result").innerHTML="Total Amount:  RS."+res;
+      
+        }
+    </script>
+</body>
+</html>

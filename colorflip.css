@@ -1,0 +1,31 @@
+#colorcode{
+    color: darkgoldenrod;
+    
+}
+nav{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    background-color: aliceblue;
+    border: 2px solid darkgreen;
+    
+}
+nav h1{
+    color: darkolivegreen;
+}
+
+.wrapper{
+    display: flex;
+    justify-content: center;
+  align-items: center;
+  
+}
+#btn{
+    margin-top: 300px;
+    padding: 20px;
+    color:darkslategray;
+    font-weight: bold;
+    font-size: larger;
+    background-color: lightblue;
+}

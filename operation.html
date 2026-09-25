@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="op.css" rel="stylesheet" >
+</head>
+<body>
+    <center><form class="form">
+        <h2 class="head">OPERATION SYSTEM</h2>
+        <input type="text" id="input" placeholder="ENTER EXPRERSSION eg (2*5)"><br><br><br>
+    
+        <button type="button" class="button" onclick="calc()">SUBMIT</button>
+        <div id="output">
+
+        </div>
+    </form>
+   
+    </center>
+    <script>
+        function calc() {
+
+            let input=document.getElementById("input").value;
+            //find operator as string
+            let operator="";
+            if(input.includes("+"))
+               operator="+";
+            else if(input.includes("-"))
+               operator="-";
+            else if(input.includes("*"))
+               operator="*";
+             else if(input.includes("%"))
+               operator="%";
+           //split operands
+           let parts=input.split(operator);//split operator first
+          let num1= Number(parts[0]);
+          let num2= Number(parts[1]);
+          let ans="";
+          switch(operator){
+            case "+":
+                ans=num1+num2;
+                break;
+            case "-":
+                ans=num1-num2;
+                break;
+              case "*":
+                ans=num1*num2;
+                break;
+              case "%":
+                ans=num1%num2;
+                break;
+            }
+          let output=document.getElementById("output");
+        output.innerHTML=" THE ANSWER FOR YOUR EXPRESIION IS:    "   +ans;
+            
+        }
+    </script> 
+</body>
+
+</html>
